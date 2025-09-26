@@ -2,5 +2,12 @@
     "cSpell.words": [
         "Gannaway",
         "WPILIB"
+    ],
+    "spellright.language": [
+        "en"
+    ],
+    "spellright.documentTypes": [
+        "latex",
+        "plaintext"
     ]
 }
