@@ -2,7 +2,7 @@
 layout: default
 title:  Bluetooth
 author: Joshua Duross
-permalink: /programming/bluetooth.html
+permalink: /scouting app computer/bluetooth.html
 nav_order: 3
 ---
 
